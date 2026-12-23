@@ -18,7 +18,8 @@ jobs:
         with:
           persist-credentials: false
       - name: Tag matches the addon version
-        run: grep -qx "## Version: ${GITHUB_REF_NAME#v}" <(tr -d '\r' < 500miles.toc)
+        run: |
+          grep -qx "## Version: ${GITHUB_REF_NAME#v}" <(tr -d '\r' < 500miles.toc)
       - name: Test and package
         run: |
           sudo apt-get update && sudo apt-get install --yes lua5.1
