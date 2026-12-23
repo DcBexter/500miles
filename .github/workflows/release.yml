@@ -1,0 +1,31 @@
+name: Release
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: read
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Tag matches the addon version
+        run: grep -qx "## Version: ${GITHUB_REF_NAME#v}" <(tr -d '\r' < 500miles.toc)
+      - name: Test and package
+        run: |
+          sudo apt-get update && sudo apt-get install --yes lua5.1
+          lua5.1 tests/test.lua
+          python3 tests/check-wow-targets.py
+          python3 tests/package.py
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "$GITHUB_REF_NAME" dist/* --verify-tag --title "500miles $GITHUB_REF_NAME" --generate-notes
