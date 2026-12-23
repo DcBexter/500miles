@@ -34,6 +34,11 @@ with zipfile.ZipFile(archive) as package:
     assert package.namelist() == ["500miles/" + name for name in files]
     for name in files:
         assert package.read("500miles/" + name) == contents[name], f"Changed bytes: {name}"
+# Addon managers such as WowUp read from this file which game versions the ZIP is for.
+flavors = {1: "classic", 2: "bcc", 3: "wrath", 4: "cata", 5: "mists"}
+metadata = [{"flavor": flavors.get(i // 10000, "mainline"), "interface": i} for i in sorted(interfaces)]
+release = {"releases": [{"name": "500miles", "version": version, "filename": archive.name, "nolib": False, "metadata": metadata}]}
+(dist / "release.json").write_text(json.dumps(release, indent=2) + "\n")
 digest = hashlib.sha256(archive.read_bytes()).hexdigest()
 (dist / (archive.name + ".sha256")).write_text(digest + "  " + archive.name + "\n")
 print(f"PASS: {archive.name}, {len(files)} files, {archive.stat().st_size} bytes, SHA256 {digest}")
