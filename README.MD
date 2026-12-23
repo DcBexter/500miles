@@ -1,4 +1,4 @@
-<h1 align="center">500miles</h1>
+<h1 align="center"><img src="https://raw.githubusercontent.com/DcBexter/500miles/master/assets/logo.png" alt="500miles" width="800"></h1>
 
 <p align="center">
 <a href="../../releases/latest"><img src="https://img.shields.io/github/v/release/DcBexter/500miles?label=Version" alt="Version"></a>

@@ -1,7 +1,8 @@
 ## Title: 500miles
-## Version: 1.2.0
+## Version: 1.2.1
 ## Author: DcBexter
 ## Interface: 120107, 50504, 11509, 20506, 38002
+## IconTexture: Interface\AddOns\500miles\icon.tga
 ## Notes: Random music while auto-running. Uses the Ambience sound channel.
 
 500miles.lua

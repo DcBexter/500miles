@@ -9,7 +9,7 @@ python3 tests/check-wow-targets.py
 python3 tests/package.py
 ```
 
-The last command builds `dist/500miles-1.2.0.zip`, reads every member back, checks TOC targets, preserves exact music bytes, and writes SHA256. ZIP contains a single `500miles` directory ready for `Interface/AddOns`, including README and compatibility notes.
+The last command builds `dist/500miles-1.2.1.zip`, reads every member back, checks TOC targets, preserves exact music bytes, and writes SHA256. ZIP contains a single `500miles` directory ready for `Interface/AddOns`, including README and compatibility notes.
 
 GitHub Actions runs on PRs, master pushes and weekly. It checks current Blizzard client patches/API references, Lua behavior and installable ZIP. A new WoW patch fails compatibility check until reviewed; CI never publishes a new compatibility claim automatically. A release is built and published only when a tag matching the version in `500miles.toc` is pushed, for example `v1.2.0`. Renovate updates actual pinned GitHub Actions dependencies: all dependency updates including major/minor/patch, pins/digests, submodules and security updates can merge only after branch-required checks. A metadata-only workflow queues Dependabot automatic merges; product PRs are excluded. Lua is supplied by Ubuntu's maintained package repository for 5.1 syntax testing. No runtime libraries are bundled with this addon.
 
