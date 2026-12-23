@@ -1,5 +1,12 @@
 500miles
 ------------------
+
+[![Version](https://img.shields.io/github/v/release/DcBexter/500miles?include_prereleases&label=Version)](../../releases)
+[![Build](https://img.shields.io/github/actions/workflow/status/DcBexter/500miles/ci.yml?branch=master&label=Build)](../../actions/workflows/ci.yml)
+[![Security](https://img.shields.io/github/actions/workflow/status/DcBexter/500miles/codeql.yml?branch=master&label=Security)](../../actions/workflows/codeql.yml)
+[![Downloads](https://img.shields.io/github/downloads/DcBexter/500miles/total?label=Downloads)](../../releases)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-support-FF5E5B?logo=kofi&logoColor=white)](https://ko-fi.com/DcBexter)
+
 ### A music player that plays a song randomly from a selected set of music files, when you start auto running.
 Easy to customize it to play your own music. Simply replace the 3 included Files or add your own!
 Source code and instructions on [GitHub](https://github.com/DcBexter/500miles "https://github.com/DcBexter/500miles")
