@@ -42,4 +42,4 @@ Songs that fit well: *I'm Gonna Be* by The Proclaimers, *These Boots Are Made fo
 
 Music: *Symphonie des Todes*, *Das Gelage* and *Die Letzten Heiden* by our band Widrir. © Widrir, all rights reserved.
 
-[Report a problem](https://github.com/DcBexter/500miles/issues) · [For developers](https://github.com/DcBexter/500miles/blob/master/CONTRIBUTING.md)
+[Report a problem](https://github.com/DcBexter/500miles/issues) · [For developers](https://github.com/DcBexter/500miles/blob/master/CONTRIBUTING.md) · [More software](https://dcbexter.github.io/en/)
